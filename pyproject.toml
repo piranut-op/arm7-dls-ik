@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arm7-kin"
+version = "0.1.0"
+description = "Forward + inverse kinematics (DLS, redundant) for a 7-DOF arm, validated against MATLAB and a URDF."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Piranut Phlong" }]
+keywords = ["robotics", "kinematics", "inverse-kinematics", "jacobian", "dls", "7-dof", "redundant-manipulator"]
+dependencies = [
+    "numpy>=1.21",
+    "urdf-parser-py>=0.0.4",
+]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.3"]
+
+[tool.setuptools]
+packages = ["arm7_kin"]
